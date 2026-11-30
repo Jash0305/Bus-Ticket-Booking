@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyage - Bus Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">VOYAGE<span>.</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#booking">Book Tickets</a>
+        <a href="#footer">Contact</a>
+    </nav>
+    <span class="nav-tag">TRAVEL IN STYLE</span>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">THE ART OF TRAVELLING</span>
+
+        <h1>Every Journey<br>
+        Deserves a <span>Beautiful</span> Beginning.</h1>
+
+        <p>Discover new destinations, embrace the journey
+        and travel in complete comfort.</p>
+
+        <a href="#booking" class="explore-btn">
+            Reserve Your Seat &nbsp; →
+        </a>
+    </div>
+
+    <div class="hero-note">
+        <span>01 / 03</span>
+        <p>YOUR NEXT ADVENTURE STARTS HERE</p>
+    </div>
+</section>
+
+<main id="booking">
+
+    <div class="intro">
+        <span class="section-tag">YOUR TRAVEL EXPERIENCE</span>
+        <h2>Plan Your Journey</h2>
+        <p>Complete the details below to reserve your journey.</p>
+    </div>
+
+    <form action="#" method="post">
+
+        <section class="form-section">
+            <div class="section-heading">
+                <span class="number">01</span>
+                <div>
+                    <h2>Passenger Details</h2>
+                    <p>Tell us who is travelling.</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name"
+                    placeholder="Enter your full name"
+                    minlength="3" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email"
+                    placeholder="example@email.com" required>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Mobile Number *</label>
+                    <input type="tel" id="phone" name="phone"
+                    placeholder="10 digit mobile number"
+                    pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="field">
+                    <label for="age">Age *</label>
+                    <input type="number" id="age" name="age"
+                    min="1" max="100" placeholder="Your age" required>
+                </div>
+
+                <div class="field full">
+                    <label for="gender">Gender *</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Choose your gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="section-heading">
+                <span class="number">02</span>
+                <div>
+                    <h2>Journey Details</h2>
+                    <p>Where would you like to go?</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label for="from">From *</label>
+                    <input type="text" id="from" name="from"
+                    list="cities" placeholder="Departure city" required>
+                </div>
+
+                <div class="field">
+                    <label for="to">To *</label>
+                    <input type="text" id="to" name="to"
+                    list="cities" placeholder="Destination city" required>
+                </div>
+
+                <datalist id="cities">
+                    <option value="Chennai">
+                    <option value="Bangalore">
+                    <option value="Coimbatore">
+                    <option value="Madurai">
+                    <option value="Trichy">
+                    <option value="Hyderabad">
+                    <option value="Mumbai">
+                    <option value="Pondicherry">
+                    <option value="Kochi">
+                    <option value="Tirunelveli">
+                </datalist>
+
+                <div class="field">
+                    <label for="date">Date of Journey *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="field">
+                    <label for="passengers">Number of Passengers *</label>
+                    <input type="number" id="passengers"
+                    name="passengers" min="1" max="3"
+                    value="1" required>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="section-heading">
+                <span class="number">03</span>
+                <div>
+                    <h2>Additional Passengers</h2>
+                    <p>Optional details for your travel companions.</p>
+                </div>
+            </div>
+
+            <div class="passenger-card">
+                <h3>Passenger 02 <span>OPTIONAL</span></h3>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label>Full Name</label>
+                        <input type="text" name="passenger2"
+                        placeholder="Passenger name">
+                    </div>
+
+                    <div class="field">
+                        <label>Age</label>
+                        <input type="number" name="age2"
+                        min="1" max="100" placeholder="Age">
+                    </div>
+
+                    <div class="field full">
+                        <label>Gender</label>
+                        <select name="gender2">
+                            <option value="">Select Gender</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="passenger-card">
+                <h3>Passenger 03 <span>OPTIONAL</span></h3>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label>Full Name</label>
+                        <input type="text" name="passenger3"
+                        placeholder="Passenger name">
+                    </div>
+
+                    <div class="field">
+                        <label>Age</label>
+                        <input type="number" name="age3"
+                        min="1" max="100" placeholder="Age">
+                    </div>
+
+                    <div class="field full">
+                        <label>Gender</label>
+                        <select name="gender3">
+                            <option value="">Select Gender</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="section-heading">
+                <span class="number">04</span>
+                <div>
+                    <h2>Bus Preferences</h2>
+                    <p>Choose the comfort you prefer.</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label for="bus">Bus Type *</label>
+                    <select id="bus" name="bus" required>
+                        <option value="">Choose bus type</option>
+                        <option>AC</option>
+                        <option>Non-AC</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="seat">Seat Type *</label>
+                    <select id="seat" name="seat" required>
+                        <option value="">Choose seat type</option>
+                        <option>Seater</option>
+                        <option>Sleeper</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="boarding">Boarding Point *</label>
+                    <input type="text" id="boarding"
+                    name="boarding" placeholder="Boarding location" required>
+                </div>
+
+                <div class="field">
+                    <label for="dropping">Dropping Point *</label>
+                    <input type="text" id="dropping"
+                    name="dropping" placeholder="Dropping location" required>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="section-heading">
+                <span class="number">05</span>
+                <div>
+                    <h2>Payment Details</h2>
+                    <p>Select your preferred payment method.</p>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="payment">Payment Method *</label>
+                <select id="payment" name="payment" required>
+                    <option value="">Choose payment method</option>
+                    <option>UPI</option>
+                    <option>Debit Card</option>
+                    <option>Credit Card</option>
+                    <option>Cash</option>
+                </select>
+            </div>
+        </section>
+
+        <div class="buttons">
+            <button type="submit">Book My Ticket &nbsp; →</button>
+            <button type="reset" class="reset-btn">Reset Form</button>
+        </div>
+
+        <p class="form-note">* Required fields must be completed.</p>
+
+    </form>
+</main>
+
+<footer id="footer">
+    <div class="footer-logo">VOYAGE<span>.</span></div>
+    <p>Making every journey memorable.</p>
+    <p class="copyright">
+        © 2026 Voyage Bus Booking. All Rights Reserved.
+    </p>
+</footer>
+
+
+</body>
+</html>
